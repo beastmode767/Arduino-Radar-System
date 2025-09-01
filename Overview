@@ -1,0 +1,24 @@
+Overview:
+An HC-05 is mounted ontop of a Servo Motor that slowly rotates 180 degrees. The HC-05 sensor then indentifies if an object is within 400cm of it, and if so, will accurately display the specific distance.
+It is an amazing intro project to Electrical Engineering and I specifically was interested in "defense systems", which is why I wwanted to build this.
+
+
+
+
+Key Features:
+Real time Object detection
+180 Degree Rotation
+EXTRA: Radar display if you use additional websites not used in this specific project
+
+Hardware:
+Arduino Microcontroller
+Breadboard
+Wires
+ServoMotor
+HC-05 Sensor
+
+Software: 
+Arduino App
+C++ Coding
+
+
